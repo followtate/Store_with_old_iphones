@@ -1,0 +1,57 @@
+.my_logo {
+    border-radius: 10px;
+    width: 5%;
+    height: auto; 
+    max-width: 300px;
+    max-height: 300px;
+    vertical-align: middle;
+}
+.navigation {
+    font-size: 150%;
+    display: inline-block;
+    margin: 0 30px;
+    text-decoration: none;
+    color: white;
+    vertical-align: middle;
+
+}
+.row{
+    
+    border: 2px solid white;
+    border-radius: 10px;
+    
+}
+
+.description{
+    display: flex; 
+    flex-direction: column;
+    justify-content: space-between; 
+    height: 90%; 
+    width: 50%;
+    color: white;
+    margin-top: 2%;
+    margin-left: 5%;
+
+}
+.order-button{
+    border-radius: 10px;
+}
+.iphones{
+    width: 100%;
+    margin-bottom: 2%;
+    margin-top: 2%;
+    max-width: 400px;
+    max-height: 500px;
+    border-radius: 10px;
+}
+body{
+    background-image: url("/assets/main_background.jpeg");
+    background-size: cover;
+   height: 100vh;
+}
+header{
+    background-color: silver;
+}
+.mb-3{
+    color: white;
+}

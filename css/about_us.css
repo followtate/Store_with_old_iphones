@@ -1,0 +1,52 @@
+ body, html {
+      height: 100%;
+      margin: 0;
+      background-image: url("/assets/main_background.jpeg");
+      background-size: cover;
+      color: white;
+    }
+    .centered-container {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .form-container {
+      background-color: white;
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 600px;
+      width: 100%;
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+      color: black;
+    }
+    .my_logo {
+    border-radius: 10px;
+    width: 5%;
+    height: auto; 
+    max-width: 300px;
+    max-height: 300px;
+    vertical-align: middle;
+}
+.navigation {
+    font-size: 150%;
+    display: inline-block;
+    margin: 0 30px;
+    text-decoration: none;
+    color: white;
+    vertical-align: middle;
+
+}
+.row{
+    
+    border: 2px solid white;
+    border-radius: 10px;
+    
+}
+
+    header{
+    background-color: silver;
+}
+.mt-0 {
+  margin-top: 20 !important;
+}
